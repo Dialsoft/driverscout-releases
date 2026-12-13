@@ -3,7 +3,7 @@
 Driver Scout finds and installs missing Windows drivers on **Windows 10, Windows 11 and
 Windows Server 2016 and newer** (including Server 2025). By Dialsoft LLC.
 
-**Download the newest version:** [DriverScout.exe (1.1.0)](https://github.com/Dialsoft/driverscout-releases/raw/main/v1.1.0/DriverScout.exe)
+**Download the newest version:** [DriverScout.exe (1.1.1)](https://github.com/Dialsoft/driverscout-releases/raw/main/v1.1.1/DriverScout.exe)
 
 - One portable EXE - nothing to install. It asks for administrator rights when it starts
   (needed to install drivers).

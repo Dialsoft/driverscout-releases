@@ -1,12 +1,11 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/Dialsoft/driverscout-releases/raw/main/v1.1.0/DriverScout.exe",
-  "sha256": "85e0e306526923f5f8e9d0a6932ae637955577f3a835acf9bd681a158f63cdea",
+  "version": "1.1.1",
+  "url": "https://github.com/Dialsoft/driverscout-releases/raw/main/v1.1.1/DriverScout.exe",
+  "sha256": "490af44d45adf133b63eba2f6dae2c61adb0a4b4cf9e4fa6aebe91029f3e98b0",
   "date": "2026-12-13",
   "notes": [
-    "New Look up Windows 11 version button on every card: finds the Windows 11 driver for the device in the Microsoft Update Catalog.",
-    "On Windows Server, each Windows 11 driver found is downloaded and its setup file read, so the card says before installing whether Server will accept it or refuse it as desktop-only.",
-    "New Check if Server accepts it button on every Microsoft catalog driver.",
-    "A driver that was already checked is not downloaded again when you install it."
+    "Windows 11 versions now have their own always-open section on each card instead of being folded under Show other drivers.",
+    "A check that could not finish now shows why, with a Check again button.",
+    "The note under each card says exactly how each Windows 11 version turned out."
   ]
 }
