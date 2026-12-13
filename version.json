@@ -1,14 +1,12 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/Dialsoft/driverscout-releases/raw/main/v1.0.0/DriverScout.exe",
-  "sha256": "5630bcab096a803a2724791d6babd5d6427a0da57abf5c5435698a79f0847f7f",
+  "version": "1.1.0",
+  "url": "https://github.com/Dialsoft/driverscout-releases/raw/main/v1.1.0/DriverScout.exe",
+  "sha256": "85e0e306526923f5f8e9d0a6932ae637955577f3a835acf9bd681a158f63cdea",
   "date": "2026-12-13",
   "notes": [
-    "First release.",
-    "Device cards for every device that is missing a driver, has a problem, or runs on a basic Microsoft driver.",
-    "Searches Windows Update, the Microsoft Update Catalog (by hardware ID) and your own driver folders, including extracted SamDrivers / Snappy packs.",
-    "Safety badge on every driver: Safe (signed by Microsoft), Signed by the maker, or Not safe.",
-    "Warns about drivers written for desktop Windows only, which Windows Server refuses.",
-    "Backs up the current driver before every install, with Undo on the History page - no System Restore needed, so it works on Windows Server."
+    "New Look up Windows 11 version button on every card: finds the Windows 11 driver for the device in the Microsoft Update Catalog.",
+    "On Windows Server, each Windows 11 driver found is downloaded and its setup file read, so the card says before installing whether Server will accept it or refuse it as desktop-only.",
+    "New Check if Server accepts it button on every Microsoft catalog driver.",
+    "A driver that was already checked is not downloaded again when you install it."
   ]
 }
