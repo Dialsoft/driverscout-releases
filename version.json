@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/Dialsoft/driverscout-releases/raw/main/v1.0.0/DriverScout.exe",
+  "sha256": "5630bcab096a803a2724791d6babd5d6427a0da57abf5c5435698a79f0847f7f",
+  "date": "2026-12-13",
+  "notes": [
+    "First release.",
+    "Device cards for every device that is missing a driver, has a problem, or runs on a basic Microsoft driver.",
+    "Searches Windows Update, the Microsoft Update Catalog (by hardware ID) and your own driver folders, including extracted SamDrivers / Snappy packs.",
+    "Safety badge on every driver: Safe (signed by Microsoft), Signed by the maker, or Not safe.",
+    "Warns about drivers written for desktop Windows only, which Windows Server refuses.",
+    "Backs up the current driver before every install, with Undo on the History page - no System Restore needed, so it works on Windows Server."
+  ]
+}
